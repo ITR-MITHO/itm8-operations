@@ -1,5 +1,5 @@
-$FileName = "ExchangeSubscriptionEdition-KB5128895-x64-en.exe"
-$url = "https://download.microsoft.com/download/ff69247e-f90f-495d-a846-0de5527f3849/$FileName"
+$FileName = "ExchangeSubscriptionEdition-KB5133453-x64-en.exe"
+$url = "https://download.microsoft.com/download/ea6bc0c3-d1d8-4434-85ad-d1f021fc702f/$FileName"
 $destinationFolder = "C:\Temp"
 $destinationPath = Join-Path -Path $destinationFolder -ChildPath $fileName
 

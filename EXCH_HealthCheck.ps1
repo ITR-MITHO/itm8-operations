@@ -6,7 +6,7 @@
 .NOTES
     Must be executed from an elevated Exchange Management Shell session.
 #>
-$Version = "15.02.2562.057"
+$Version = "15.02.2562.058"
 if (-not (Get-Command Get-ExchangeServer -ErrorAction SilentlyContinue)) {
     Add-PSSnapin *Exchange* -ErrorAction SilentlyContinue
 }
